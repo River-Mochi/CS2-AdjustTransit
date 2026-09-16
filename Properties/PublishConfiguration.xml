@@ -35,14 +35,13 @@
 ### Credits
 - River-Mochi: author
 - yenyang: code review and testing.
-- transit part is inspired by Wayz's original Depot Capacity Changer.
-- Necko1996: testing
-- BugsyG: testing
+- transit part of the mod is inspired by Wayz's original Depot Capacity mod (obsolete).
+- BugsyG, Necko1996: testing
 
 ### Performance
 This is designed to *not* run in the city per-frame. Player makes changes in Options Menu > then mod goes idle.
 
-### 11+ Languages
+### 12+ Languages
 
 - English, Français, Deutsch, Español, Italiano, Polski Polish, Português Brazilian
 - 한국어, 日本語, 简体中文 (Simplified Chinese), 繁體中文 Traditional Chinese, Turkish, Vietnamese
@@ -65,17 +64,14 @@ tags: city dispatch, control municipal, public transit system change size, incre
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/adjust-transit-capactiy.1866178/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.3.6" />
+	<ModVersion Value="1.3.7" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.6.*" />
 	<!--Dependency for the mod, can be set multiple times-->
 	<Dependency Id="" />
 	<!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
 <ChangeLog>
-- Updated for game patch 1.6
-- Added Turkish and Vietnamese translations.
-- removed Options menu Transit Line policy checkbox, Public Works mod has it.
-- verbose log option now only in Debug build.
+- Updated for game patch 1.6.2
 </ChangeLog>
 	<!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
     <ExternalLink Type="github" Url="https://github.com/River-Mochi/CS2-AdjustTransit" />
