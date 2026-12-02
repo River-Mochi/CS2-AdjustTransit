@@ -1,13 +1,13 @@
 <Publish>
-	<!--Id must be set in order to update existing mod. it is not required for publishing mod for the first time-->
-	<ModId Value="123738" />
-	<!--Name of the mod to display to players-->
-	<DisplayName Value="Adjust Transit Capacity" />
-	<!--Short description of the mod-->
-	<ShortDescription Value="Increase/decrease Public Transit Depots + Total Passengers" />
-	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
-	<!--LongDescription Value="This is a long description" /-->
-	<LongDescription>
+<!--Id must be set in order to update existing mod. it is not required for publishing mod for the first time-->
+<ModId Value="123738" />
+<!--Name of the mod to display to players-->
+<DisplayName Value="Adjust Transit Capacity" />
+<!--Short description of the mod-->
+<ShortDescription Value="Increase/decrease Public Transit Depots + Total Passengers" />
+<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+<!--LongDescription Value="This is a long description" /-->
+<LongDescription>
 ### Adjust Transit Capacity (ATC)
 
 #### Features
@@ -23,13 +23,12 @@
 
 ### Important note
 - ATC is a good fit for players who only want Transit features.
-- The newer mod All Transit + Trucks (AtT) includes all of ATC plus 5 other sections combined (e.g. Industry Trucks + Deliveries, Cargo Stations+ Excavators).
-- If installing AtT, then remove ATC (since ATC is included in AtT).
-- ATC will get minor updates, but major new features will be in the AtT mod Here.
+- The newer mod is All Transit + Trucks. Best to use one or the other (uninstall the one not used).
+- ATC will get patch updates, but major new bonus features will be in the [AtT mod Here](https://mods.paradoxplaza.com/mods/138390/Windows).
 - If you want an option to reduce bus lines to 1 bus, get All Transit+Trucks mod (All vehicle Capacity).
 
 ### Support and feedback
-- If the mod helps you, give it a Like, it's free + easy :)
+- Enjoy! Best way to support is click Like 👍 button (top right).
 - Feedback on: Github, Discord. Links on the right of this page.
 
 ### Credits
@@ -39,7 +38,7 @@
 - BugsyG, Necko1996: testing
 
 ### Performance
-This is designed to *not* run in the city per-frame. Player makes changes in Options Menu > then mod goes idle.
+This is designed to not run in the city per-frame. Player makes changes in Options Menu > then mod goes idle.
 
 ### 12+ Languages
 
@@ -53,28 +52,29 @@ Game auto-increases the max based on different factors, adding stops is just the
 tags: city dispatch, control municipal, public transit system change size, increase people, depot size demand, decrease passengers
 
 </LongDescription>
-	<!--Thumbnail-->
-	<Thumbnail Value="Properties/Thumbnail-ATC.jpg" />
-	<!--Screenshot, can be set multiple times-->
-	<Screenshot Value="Properties/image10-Depots.jpg" />
-	<Screenshot Value="Properties/image20-Passengers.jpg" />
-    <Screenshot Value="Properties/image70-Languages.jpg" />
-	<!--Tag, can be set multiple times-->
-	<Tag Value="Code Mod" />
-	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/adjust-transit-capactiy.1866178/" />
-	<!--Version of the mod-->
-	<ModVersion Value="1.3.7" />
-	<!--Recommended version of the base game to use the mod-->
-	<GameVersion Value="1.6.*" />
-	<!--Dependency for the mod, can be set multiple times-->
-	<Dependency Id="" />
-	<!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
+<!--Thumbnail-->
+<Thumbnail Value="Properties/Thumbnail-ATC.jpg" />
+<!--Screenshot, can be set multiple times-->
+<Screenshot Value="Properties/image10-Depots.jpg" />
+<Screenshot Value="Properties/image20-Passengers.jpg" />
+<Screenshot Value="Properties/image70-Languages.jpg" />
+<!--Tag, can be set multiple times-->
+<Tag Value="Code Mod" />
+<!--Link to the forum post where the mod can be discussed-->
+<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/adjust-transit-capactiy.1866178/" />
+<!--Version of the mod-->
+<ModVersion Value="1.3.8" />
+<!--Recommended version of the base game to use the mod-->
+<GameVersion Value="1.7.*" />
+<!--Dependency for the mod, can be set multiple times-->
+<Dependency Id="" />
+<!-- Change log for new version. Single line or multi line. Supports minimal markdown subset -->
 <ChangeLog>
-- Updated for game patch 1.6.2
+- Updated for game patch 1.7.0
 </ChangeLog>
-	<!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
-    <ExternalLink Type="github" Url="https://github.com/River-Mochi/CS2-AdjustTransit" />
-    <ExternalLink Type="discord" Url="https://discord.gg/gwXgvtyhjc" />
+<!--External link. supported types are discord, github, youtube, twitch, x, paypal, patreon-->
+<ExternalLink Type="discord" Url="https://discord.gg/gwXgvtyhjc" />
+<ExternalLink Type="github" Url="https://github.com/River-Mochi/CS2-AdjustTransit" />
+
 
 </Publish>
